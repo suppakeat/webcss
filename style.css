@@ -1,0 +1,22 @@
+        .redtext {
+            color: #f71f1f;
+            background-color: #676fdd;
+        }
+
+        .txtalign {
+            text-align: center;
+        }
+
+        .btn{
+            text-align: center;
+            background-color: #676fdd;
+            color: #faea0b;
+            margin: 100px;
+            padding: 20px;
+            border-radius: 5px;
+        }
+        .btn:hover{
+            background-color: #faea0b;
+            color: #676fdd;
+            cursor: pointer;
+        }
